@@ -1,0 +1,6 @@
+Update SDK:
+
+```
+ufbt update
+```
+
